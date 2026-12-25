@@ -10,7 +10,7 @@ st.set_page_config(
 )
 
 # Load the trained Random Forest model
-model_path = Path("02.Notebooks/customer_churn_model_verified.pkl")
+model_path = Path("customer_churn_model_verified.pkl")
 
 if not model_path.exists():
     model_path = Path("customer_churn_model_verified.pkl")
